@@ -1,1 +1,4 @@
-3
+A. Core Items:
+
+B. Board:
+
