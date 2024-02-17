@@ -1,4 +1,4 @@
-A. Company Name: JJU Technology
+A. Company Name: VirtuTech Solutions
 
 B. Long-Term Vision Statement:
 
